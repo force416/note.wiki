@@ -1,12 +1,12 @@
 first
-    * element1
-    * element2
+  element1
+  element2
 second
-    * element4
-    * element5
+  element4
+  element5
 third
-    * element6
-    * element7
+  element6
+  element7
 fourth
-    * element8
-    * element9
+  element8
+  element9
