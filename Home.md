@@ -33,9 +33,10 @@
 * Express
 
 ## Linux
-    * ubuntu
-    * Nginx
-    * SSL
+
+* ubuntu
+* Nginx
+* SSL
 
 ## SQL
 
