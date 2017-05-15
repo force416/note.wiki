@@ -7,21 +7,34 @@
 * Java8
     * lambda
     * stream
+* Workflow Engine
+    * BPMN2.0
+    * Activiti
+* Rule Engine
+    * Drools
 * spring
     * spring boot
+* Web
+    * JWT(JSON Web Tokens)
+    * springMVC
+* Design Pattern
 * 打包工具
     * Maven
     * Gradle
-* CI工具
+* CI 工具
     * Jenkins
 
 ## JavaScript
 
+* AngularJs
 * VueJs
     * Vue-router
         * historyAPI & hashsss
     * ElementUI
 * Webpack
+    * 基本使用
+    * babel-loader
+    * Vue-loader
 * RequireJs
     * Define & Require 使用方法
 * module
@@ -37,15 +50,25 @@
 * ubuntu
 * Nginx
 * SSL
+* Docker
 
 ## SQL
 
 * MySql
 * Posgresql
 * MongoDB
+* Redis
+
+## AWS
+
+* EC2
+* RDS
 
 ## 其它
 
 * 關於書籍
     * Clean Code
     * Clean Code 番外篇
+* LeetCode
+* Blog
+    * hexo with github
