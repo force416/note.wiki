@@ -36,7 +36,7 @@
     * babel-loader
     * Vue-loader
 * RequireJs
-    * Define & Require 使用方法
+    * [[Define & Require 使用方法]]
 * module
     * AMD & CommonJS
 
